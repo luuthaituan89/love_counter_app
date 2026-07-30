@@ -1,0 +1,17 @@
+# Love Counter App - dependencies
+# Cài bằng: pip install -r requirements.txt
+
+# Bắt buộc - xử lý ảnh (avatar tròn, nền, vòng đếm ngày)
+Pillow>=10.0.0
+
+# Tùy chọn - gửi thông báo đẩy khi tới sinh nhật / ngày kỷ niệm
+# (nếu không cài, app tự dùng notify-send trên Linux hoặc popup trong app)
+plyer>=2.1.0
+
+# Tùy chọn - chạy nền + biểu tượng khay hệ thống (system tray)
+# (nếu không cài, bấm nút X sẽ đóng app như bình thường thay vì ẩn xuống khay)
+pystray>=0.19.5
+
+# Lưu ý: tkinter không cài qua pip, nó đi kèm sẵn với Python trên
+# Windows/macOS. Trên Linux (Ubuntu/Debian) nếu thiếu, cài bằng:
+#   sudo apt install python3-tk
